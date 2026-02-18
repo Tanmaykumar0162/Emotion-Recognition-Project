@@ -1,0 +1,19 @@
+# Deep Learning Core
+tensorflow==2.15.0
+numpy==1.26.4
+keras==2.15.0
+scipy==1.12.0  # Required for Image Transformations
+
+# Computer Vision & Image Processing
+opencv-python==4.9.0.80
+pillow==10.2.0
+
+# Data Science & Visualization
+pandas==2.2.0
+matplotlib==3.8.2
+scikit-learn==1.4.0
+
+# App & Notebook Interface
+streamlit==1.31.1
+jupyter==1.0.0
+ipykernel==6.29.2
